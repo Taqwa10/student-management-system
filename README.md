@@ -17,7 +17,7 @@ with role-based access.
 ### Dashboard
 Course cards with filters for department, level and semester.
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](https://github.com/Taqwa10/student-management-system/blob/main/Dashboard.png)
 
 ### Results
 Final mark, PASS/FAIL and approval status. A student sees only their own rows.
