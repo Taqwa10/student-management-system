@@ -37,7 +37,7 @@ Final mark, PASS/FAIL and approval status. A student sees only their own rows.
 ## Repository files
 | File | Content |
 |---|---|
-| [sql/student_system_ddl.sql](sql/student_system_ddl.sql) | Tables, views, functions, triggers |
+| [sql/student_system_ddl.sql](https://github.com/Taqwa10/student-management-system/blob/main/student_system_ddl.sql) | Tables, views, functions, triggers |
 | [apex/f100.sql](https://github.com/Taqwa10/student-management-system/blob/main/f100.sql) | Exported APEX application |
 
 ## How to run
