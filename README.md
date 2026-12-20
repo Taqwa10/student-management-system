@@ -38,7 +38,7 @@ Final mark, PASS/FAIL and approval status. A student sees only their own rows.
 | File | Content |
 |---|---|
 | [sql/student_system_ddl.sql](sql/student_system_ddl.sql) | Tables, views, functions, triggers |
-| [apex/f100.sql](apex/f100.sql) | Exported APEX application |
+| [apex/f100.sql](https://github.com/Taqwa10/student-management-system/blob/main/f100.sql) | Exported APEX application |
 
 ## How to run
 1. Create a free workspace at https://apex.oracle.com, or use your own Oracle 19c with APEX 24.1.
