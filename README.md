@@ -22,7 +22,7 @@ Course cards with filters for department, level and semester.
 ### Results
 Final mark, PASS/FAIL and approval status. A student sees only their own rows.
 
-![Results](screenshots/results.png)
+![Results](https://github.com/Taqwa10/student-management-system/blob/main/Results.png)
 
 ## Database objects
 | Object | Purpose |
