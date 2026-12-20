@@ -5,7 +5,7 @@ students, departments, levels, courses, exam attempts, marks and results,
 with role-based access.
 
 **Stack:** Oracle Database 19c, SQL, PL/SQL, Oracle APEX 24.1
-
+ 
 ## Features
 - Final mark calculated automatically by PL/SQL (function and triggers)
 - Pass/fail rule (pass mark 60) kept in one function
